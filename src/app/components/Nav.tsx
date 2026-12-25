@@ -2,7 +2,7 @@ import { Moon, Sun } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 
-import { cycleLang, useI18n } from '../i18n'
+import { useI18n, type Lang } from '../i18n'
 import { useTheme } from '../theme'
 import { cx } from '../lib/cx'
 
@@ -39,6 +39,12 @@ export function Nav() {
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  const langOptions: { code: Lang; label: string }[] = [
+    { code: 'fa', label: 'فارسی' },
+    { code: 'en', label: 'English' },
+    { code: 'ar', label: 'العربية' },
+  ]
+
   const iconButton = 'grid size-9 shrink-0 place-items-center rounded-[10px] border border-line-strong text-muted transition-colors hover:border-fg hover:text-fg'
 
   const link = (to: string, label: string) => (
@@ -73,14 +79,22 @@ export function Nav() {
           <a href={`mailto:${c.site.email}`} className="link-draw hidden whitespace-nowrap text-[14px] text-muted transition-colors hover:text-fg md:inline">
             {c.ui.nav.contact}
           </a>
-          <button
-            type="button"
-            onClick={() => setLang(cycleLang(lang))}
-            aria-label={c.ui.nav.switchAria}
-            className="whitespace-nowrap rounded-[10px] border border-line-strong px-2 py-1.5 text-[12px] text-muted transition-colors hover:border-fg hover:text-fg sm:px-3 sm:text-[13px]"
-          >
-            {c.ui.nav.switchLabel}
-          </button>
+          <div className="flex items-center rounded-[10px] border border-line-strong p-0.5" role="group" aria-label={c.ui.nav.switchAria}>
+            {langOptions.map(({ code, label }) => (
+              <button
+                key={code}
+                type="button"
+                onClick={() => setLang(code)}
+                aria-pressed={lang === code}
+                className={cx(
+                  'whitespace-nowrap rounded-[8px] px-1.5 py-1 text-[11px] transition-colors sm:px-2.5 sm:text-[13px]',
+                  lang === code ? 'bg-fg text-bg' : 'text-muted hover:text-fg',
+                )}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
           <button
             type="button"
             onClick={toggle}
