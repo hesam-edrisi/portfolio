@@ -96,11 +96,11 @@ Born Esfand 1373 (1995).
 
 - **Link:** https://bonyani.ir/fa/app
 - **Type:** Client / collaboration project (team work)
-- **Stack:** React, JavaScript, Tailwind CSS [TODO: confirm final stack]
+- **Stack:** React, JavaScript, Tailwind CSS [TODO: confirm final stack; add the AI tools and libraries you use]
 
 - **Problem:** School students in Iran need a clear way to find and buy the right course for their grade, from 7th to 12th, and their field (math, science, humanities) or for the konkur, on web and mobile.
 - **Solution:** [TODO: your main contribution: which pages, components or features you built. Example: "Responsive React pages for …, built with Tailwind components."]
-- **My Role:** Front-end developer in a team. I built and maintained UI with React and Tailwind CSS, and worked in Scrum with the team and client. [TODO: team size, ticket tool, ceremonies you joined]
+- **My Role:** Front-end developer, AI developer and software tester in a team. I build and maintain UI with React and Tailwind CSS, work on the AI parts of the product, and test the app as QA. I work in Scrum with the team and client. [TODO: team size, ticket tool, ceremonies you joined]
 - **Result:** [TODO: outcome in one line: live and used by real users, key screens delivered, feedback from client, Lighthouse score if measured]
 - **Status:** Live at bonyani.ir/fa/app
 

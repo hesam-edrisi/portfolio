@@ -95,7 +95,7 @@ Born Esfand 1373 (1995).
 
 - **Problem:** Students and their parents need a simple way to find, compare and buy the right course for their grade and exam, with clear prices and a set access period.
 - **Solution:** [TODO: your part: requirements clarification, task planning, tracking in Jira, communication between client and developers, release review]
-- **My Role:** [TODO: confirm — e.g. coordination, planning, front-end development, stakeholder communication]
+- **My Role:** Front-end developer, AI developer and software tester in the team. [TODO: confirm your product/coordination tasks, e.g. requirements clarification, task planning, tracking in Jira, communication with the client]
 - **Result:** [TODO: outcome: on-time delivery, scope covered, client feedback]
 - **Status:** Live at bonyani.ir/fa/app
 
