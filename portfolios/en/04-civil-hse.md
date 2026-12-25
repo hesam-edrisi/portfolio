@@ -41,7 +41,7 @@ I am expanding into HSE. [TODO: state your HSE course or certificate and status.
 
 I also work as a front-end developer and study software testing, Django, Docker and Linux. This adds practical Excel, data and reporting skills. [TODO: decide how much of the software side to show on the Civil CV; keep it short if the role is site/office engineering.]
 
-I speak Persian (native) and English (Duolingo 125, about IELTS 6.5).
+I speak Persian (native) and English (Duolingo English Test 125: Speaking 110, Writing 120, Reading 140, Listening 120).
 
 Born Esfand 1373 (1995).
 
@@ -78,7 +78,7 @@ Born Esfand 1373 (1995).
 **Communication and teamwork**
 - Reporting to management and stakeholders
 - Coordination with contractors and site teams
-- Bilingual documentation: Persian (native), English (Duolingo 125, about IELTS 6.5)
+- Bilingual documentation: Persian (native), English (Duolingo English Test 125: Speaking 110, Writing 120, Reading 140, Listening 120)
 
 ---
 
@@ -167,7 +167,7 @@ Born Esfand 1373 (1995).
 
 **Languages**
 - Persian — native
-- English — Duolingo English Test 125 (about IELTS 6.5) [TODO: test date]
+- English — Duolingo English Test 125 — Speaking 110, Writing 120, Reading 140, Listening 120 [TODO: test date]
 
 ---
 

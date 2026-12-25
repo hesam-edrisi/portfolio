@@ -40,7 +40,7 @@ I have worked on Bonyani, a client/collaboration web app, and I build personal p
 
 I communicate well with stakeholders and teammates. I like clear tickets, small commits and code that is easy to read.
 
-I speak Persian (native) and English (Duolingo 125, about IELTS 6.5).
+I speak Persian (native) and English (Duolingo English Test 125: Speaking 110, Writing 120, Reading 140, Listening 120).
 
 Born Esfand 1373 (1995).
 
@@ -186,7 +186,7 @@ Born Esfand 1373 (1995).
 
 **Languages**
 - Persian — native
-- English — Duolingo English Test 125 (about IELTS 6.5) [TODO: test date]
+- English — Duolingo English Test 125 — Speaking 110, Writing 120, Reading 140, Listening 120 [TODO: test date]
 
 ---
 

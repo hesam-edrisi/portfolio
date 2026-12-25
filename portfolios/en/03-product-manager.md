@@ -38,7 +38,7 @@ As a front-end developer, I built features with React, JavaScript and Tailwind C
 
 My next step is product management. I bring planning, reporting, stakeholder communication and enough technical depth to talk with engineers and to read the product I manage. I am also learning Django, Docker, Linux and testing so my technical understanding stays current.
 
-I speak Persian (native) and English (Duolingo 125, about IELTS 6.5).
+I speak Persian (native) and English (Duolingo English Test 125: Speaking 110, Writing 120, Reading 140, Listening 120).
 
 Born Esfand 1373 (1995).
 
@@ -79,7 +79,7 @@ Born Esfand 1373 (1995).
 **Communication**
 - Written progress reports
 - Team and stakeholder alignment
-- Bilingual: Persian (native), English (Duolingo 125, about IELTS 6.5)
+- Bilingual: Persian (native), English (Duolingo English Test 125: Speaking 110, Writing 120, Reading 140, Listening 120)
 
 ---
 
@@ -178,7 +178,7 @@ Born Esfand 1373 (1995).
 
 **Languages**
 - Persian — native
-- English — Duolingo English Test 125 (about IELTS 6.5) [TODO: test date]
+- English — Duolingo English Test 125 — Speaking 110, Writing 120, Reading 140, Listening 120 [TODO: test date]
 
 ---
 

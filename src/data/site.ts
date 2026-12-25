@@ -42,7 +42,7 @@ export const about = {
     ['Based in', 'Iran'],
     ['Born', 'Esfand 1373 (1995)'],
     ['Education', 'B.Sc. Civil Engineering'],
-    ['Languages', 'Persian (native) · English, Duolingo 125 (about IELTS 6.5)'],
+    ['Languages', 'Persian (native) · English, Duolingo 125 (Speaking 110 · Writing 120 · Reading 140 · Listening 120)'],
     ['Expanding into', 'Software testing, Selenium, Django, Docker, Linux'],
   ],
   skills: [
