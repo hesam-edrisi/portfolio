@@ -86,6 +86,8 @@ export interface Project {
   size: 'large' | 'small'
 }
 
+const asset = (p: string) => `${import.meta.env.BASE_URL}${p}`
+
 export const projects: Project[] = [
   {
     slug: 'bonyani',
@@ -98,6 +100,7 @@ export const projects: Project[] = [
     role: ['Front-End Development', 'AI Development', 'QA / Software Testing', 'Scrum teamwork'],
     deliverables: ['Responsive React UI', 'Tailwind components', 'AI features', 'Software testing', 'Ticket-based workflow'],
     link: 'https://bonyani.ir/fa/app',
+    cover: asset('images/projects/bonyani.jpg'),
     body: [
       'Bonyani is an online learning platform for school students in Iran. It lists courses by grade, from 7th to 12th, and by field: math, science and humanities. It also has special exam-night packages and konkur courses, with teacher names, prices and a 12-month access period. The platform runs on the web and as a mobile app.',
       'On this client project I work with a team as a front-end developer, AI developer and software tester. I turn designs and requirements into responsive interfaces with React, JavaScript and Tailwind CSS, work on the AI parts of the product, and test the app as QA. The team works in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
@@ -116,6 +119,7 @@ export const projects: Project[] = [
     role: ['Personal project'],
     deliverables: ['Website'],
     link: 'https://nissan-motors.info',
+    cover: asset('images/projects/nissan-motors-info.jpg'),
     body: [
       'Nissan Motors Info is a personal website project. It is live at nissan-motors.info.',
       'It is separate from client work: a personal project where I practice new ideas and keep my front-end skills sharp.',
@@ -133,6 +137,7 @@ export const projects: Project[] = [
     role: ['Personal project'],
     deliverables: ['Website'],
     link: 'https://labinofood.com',
+    cover: asset('images/projects/labino-food.jpg'),
     body: [
       'Labino Food is a personal website project. It is live at labinofood.com.',
       'It is separate from client work: a personal project where I try layouts, content structure and performance ideas.',
