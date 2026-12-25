@@ -42,7 +42,7 @@ export const ui = {
     send: 'Send',
     sendError: 'Could not submit. Try again.',
   },
-  title: 'Hesam Edrisi — Front-End Developer, Technical Office',
+  title: 'Hesam Edrisi — Web Developer, Python Developer, QA, Product Manager, Scrum Master',
 }
 
 export type Ui = typeof ui

@@ -4,7 +4,7 @@
 
 export const site = {
   name: 'Hesam Edrisi',
-  role: 'Front-End Developer · Technical Office · QA · Product',
+  role: 'Web Developer · Python Developer · QA · Product Manager · Scrum Master · Technical Office',
   location: 'Iran',
   timezone: 'Asia/Tehran',
   email: 'Hesamedrisi1995@gmail.com',
@@ -19,7 +19,7 @@ export const site = {
     { label: 'Email', href: 'mailto:Hesamedrisi1995@gmail.com' },
   ],
   marquee: [
-    'Front-end development',
+    'Web development',
     'React',
     'Tailwind CSS',
     'JavaScript',
@@ -31,7 +31,7 @@ export const site = {
 }
 
 export const about = {
-  headline: ['Front-end developer,', 'technical office,', 'enduring, unified quality'],
+  headline: ['Web developer,', 'technical office,', 'enduring, unified quality'],
   lead:
     'I turn designs and requirements into clean, responsive interfaces with React, JavaScript and Tailwind CSS. Before code, I worked in technical offices: progress reports, MSP schedules, contractor payment certificates, AutoCAD drawing review and document control.',
   paragraphs: [
@@ -49,7 +49,7 @@ export const about = {
   ],
   skills: [
     {
-      title: 'Front-end',
+      title: 'Web',
       items: ['HTML5, CSS3, JavaScript', 'React, Tailwind CSS', 'Responsive interfaces', 'Node.js (basic)', 'Git and GitHub'],
     },
     {
@@ -97,14 +97,14 @@ export const projects: Project[] = [
     category: 'Web app',
     status: 'Live',
     tint: '#dfe3f7',
-    summary: 'A live online learning platform for school students in Iran: courses by grade and field, exam-night packages and konkur courses, on web and mobile. Front-end development, AI development and software testing with React, JavaScript and Tailwind CSS in an Agile/Scrum team.',
-    role: ['Front-End Development', 'AI Development', 'QA / Software Testing', 'Scrum teamwork'],
+    summary: 'A live online learning platform for school students in Iran: courses by grade and field, exam-night packages and konkur courses, on web and mobile. Web development, AI development and software testing with React, JavaScript and Tailwind CSS in an Agile/Scrum team.',
+    role: ['Web Development', 'AI Development', 'QA / Software Testing', 'Scrum teamwork'],
     deliverables: ['Responsive React UI', 'Tailwind components', 'AI features', 'Software testing', 'Ticket-based workflow'],
     link: 'https://bonyani.ir/fa/app',
     cover: asset('images/projects/bonyani.webp'),
     body: [
       'Bonyani is an online learning platform for school students in Iran. It lists courses by grade, from 7th to 12th, and by field: math, science and humanities. It also has special exam-night packages and konkur courses, with teacher names, prices and a 12-month access period. The platform runs on the web and as a mobile app.',
-      'On this project I work with a team as a front-end developer, AI developer and software tester. I turn designs and requirements into responsive interfaces with React, JavaScript and Tailwind CSS, work on the AI parts of the product, and test the app as QA. The team works in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
+      'On this project I work with a team as a web developer, AI developer and software tester. I turn designs and requirements into responsive interfaces with React, JavaScript and Tailwind CSS, work on the AI parts of the product, and test the app as QA. The team works in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
       'The app is live at bonyani.ir/fa/app and has a mobile app too.',
     ],
     size: 'large',
@@ -122,7 +122,7 @@ export const projects: Project[] = [
     cover: asset('images/projects/nissan-motors-info.webp'),
     body: [
       'Nissan Motors Info is a website project. It is live at nissan-motors.info.',
-      'On this site I try new ideas and keep my front-end skills sharp.',
+      'On this site I try new ideas and keep my web skills sharp.',
     ],
     size: 'small',
   },
@@ -173,7 +173,7 @@ export type ExperienceInfo = (typeof experience)[number]
 
 export const services = [
   {
-    title: 'Front-end development',
+    title: 'Web development',
     body: 'Responsive interfaces built with React, JavaScript and Tailwind CSS. Reusable components, layouts that work on phone and desktop, and work inside your Scrum team and ticket tool.',
   },
   {
@@ -193,8 +193,28 @@ export const services = [
 export const experience = [
   {
     period: '',
-    title: 'Front-End Developer',
+    title: 'Web Developer',
     detail: 'React, JavaScript and Tailwind CSS in Agile/Scrum teams. Project: Bonyani app.',
+  },
+  {
+    period: '',
+    title: 'Python Developer',
+    detail: 'Python, Pandas, NumPy, FastAPI and PostgreSQL.',
+  },
+  {
+    period: '',
+    title: 'QA',
+    detail: 'Manual testing, test cases, clear bug reports, regression checks, Jira and automation with Selenium.',
+  },
+  {
+    period: '',
+    title: 'Product Manager',
+    detail: 'Planning, progress reports, schedules in MSP, stakeholder communication and clear requirements.',
+  },
+  {
+    period: '',
+    title: 'Scrum Master',
+    detail: 'Agile/Scrum workflow: clear tickets, small commits and regular reviews.',
   },
   {
     period: '',
