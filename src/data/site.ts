@@ -154,9 +154,11 @@ export const projects: Project[] = [
     summary: 'Website project for Blue Cottage, a guesthouse in Talesh.',
     role: ['Website project'],
     deliverables: ['Guesthouse website'],
+    link: 'https://www.instagram.com/talesh.garden',
+    cover: asset('images/projects/blue-cottage-talesh.jpg'),
     body: [
       'Blue Cottage is a guesthouse in Talesh. This project covers its website and online presence.',
-      'The site is still in progress. The live link will be added when it is ready.',
+      'The website is still in progress. You can follow Blue Cottage on Instagram: @talesh.garden.',
       'Blue Cottage sits in the nature of Talesh, near the kiwi garden where I spend time.',
     ],
     size: 'large',

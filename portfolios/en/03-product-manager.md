@@ -101,7 +101,7 @@ Born Esfand 1373 (1995).
 
 ### Project 2 — Blue Cottage Talesh Guesthouse Project · Personal / [TODO: confirm client]
 
-- **Link:** [TODO: placeholder link]
+- **Link:** https://www.instagram.com/talesh.garden (Instagram: @talesh.garden; website in progress, link TODO)
 - **Type:** [TODO: confirm personal or client]
 - **Product area:** guesthouse website and online presence
 
@@ -228,7 +228,7 @@ Books I value: *Faust*, *The Master and Margarita*, *The Picture of Dorian Gray*
 
 - [ ] Exact product/coordination tasks on Bonyani (what you decided, planned or tracked).
 - [ ] Bonyani users, goal and a measurable outcome.
-- [ ] Blue Cottage: link, role, status, personal or client.
+- [ ] Blue Cottage: website live link, role, status, personal or client.
 - [ ] Work project names, dates and outcomes (with numbers if possible).
 - [ ] Any PM/Agile course or certificate.
 - [ ] Backlog, user story or acceptance criteria sample (can be created).

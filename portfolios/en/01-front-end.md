@@ -130,7 +130,7 @@ Born Esfand 1373 (1995).
 
 ### Project 4 — Blue Cottage Talesh Guesthouse Website  ·  Personal / [TODO: confirm client]
 
-- **Link:** [TODO: placeholder link]
+- **Link:** https://www.instagram.com/talesh.garden (Instagram: @talesh.garden; website in progress, link TODO)
 - **Type:** [TODO: confirm — personal project or client work]
 - **Stack:** [TODO: confirm stack]
 
@@ -238,7 +238,7 @@ Books I return to: *Faust*, *The Master and Margarita*, *The Picture of Dorian G
 - [ ] University name and graduation years.
 - [ ] Bonyani: problem sentence, your exact features, team size, ticket tool, measurable result.
 - [ ] Nissan and Labino: stack, your role, outcome.
-- [ ] Blue Cottage: live link, role, personal or client.
+- [ ] Blue Cottage: website live link, role, personal or client.
 - [ ] Course names, providers and dates; English test date.
 - [ ] Skill levels or years per skill.
 - [ ] One or two measured results (Lighthouse score, pages delivered, load time).

@@ -139,9 +139,11 @@ export const projects: Project[] = [
     summary: 'پروژهٔ وب‌سایت Blue Cottage، اقامتگاهی در تالش.',
     role: ['پروژهٔ وب‌سایت'],
     deliverables: ['وب‌سایت اقامتگاه'],
+    link: 'https://www.instagram.com/talesh.garden',
+    cover: asset('images/projects/blue-cottage-talesh.jpg'),
     body: [
       'Blue Cottage یک اقامتگاه در تالش است. این پروژه وب‌سایت و حضور آنلاین آن را پوشش می‌دهد.',
-      'سایت هنوز در حال ساخت است. لینک نسخهٔ نهایی وقتی آماده شد اضافه می‌شود.',
+      'سایت هنوز در حال ساخت است. صفحهٔ اینستاگرام Blue Cottage را در @talesh.garden ببینید.',
       'Blue Cottage در طبیعت تالش است، نزدیک باغ کیویی که در آن وقت می‌گذرانم.',
     ],
     size: 'large',
