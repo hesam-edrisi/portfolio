@@ -45,13 +45,13 @@ export function Nav() {
     { code: 'ar', label: 'العربية' },
   ]
 
-  const iconButton = 'grid size-9 shrink-0 place-items-center rounded-[10px] border border-line-strong text-muted transition-colors hover:border-fg hover:text-fg'
+  const iconButton = 'grid size-8 shrink-0 place-items-center sm:size-9 rounded-[10px] border border-line-strong text-muted transition-colors hover:border-fg hover:text-fg'
 
   const link = (to: string, label: string) => (
     <NavLink
       key={to}
       to={to}
-      className={({ isActive }) => cx('link-draw whitespace-nowrap text-[13px] transition-colors sm:text-[14px]', isActive || (to !== '/' && location.pathname.startsWith(to)) ? 'text-fg' : 'text-muted hover:text-fg')}
+      className={({ isActive }) => cx('link-draw whitespace-nowrap text-[12px] transition-colors sm:text-[14px]', isActive || (to !== '/' && location.pathname.startsWith(to)) ? 'text-fg' : 'text-muted hover:text-fg')}
     >
       {label}
     </NavLink>
@@ -66,16 +66,16 @@ export function Nav() {
       )}
     >
       <div className="mx-auto grid h-16 max-w-[1400px] grid-cols-[1fr_auto_1fr] items-center gap-2 px-4 sm:gap-6 sm:px-8">
-        <nav className="flex items-center gap-3 sm:gap-6">
+        <nav className="flex items-center gap-2 sm:gap-6">
           {link('/#work', c.ui.nav.work)}
           {link('/about', c.ui.nav.about)}
         </nav>
 
-        <Link to="/" className="justify-self-center whitespace-nowrap text-[14px] font-medium sm:text-[15px]">
+        <Link to="/" className="justify-self-center whitespace-nowrap text-[12px] font-medium sm:text-[15px]">
           {c.site.name}
         </Link>
 
-        <div className="flex items-center justify-end gap-2 sm:gap-3">
+        <div className="flex items-center justify-end gap-1.5 sm:gap-3">
           <a href={`mailto:${c.site.email}`} className="link-draw hidden whitespace-nowrap text-[14px] text-muted transition-colors hover:text-fg md:inline">
             {c.ui.nav.contact}
           </a>
@@ -87,7 +87,7 @@ export function Nav() {
                 onClick={() => setLang(code)}
                 aria-pressed={lang === code}
                 className={cx(
-                  'whitespace-nowrap rounded-[8px] px-1.5 py-1 text-[11px] transition-colors sm:px-2.5 sm:text-[13px]',
+                  'whitespace-nowrap rounded-[8px] px-1 py-1 text-[10px] transition-colors sm:px-2.5 sm:text-[13px]',
                   lang === code ? 'bg-fg text-bg' : 'text-muted hover:text-fg',
                 )}
               >
