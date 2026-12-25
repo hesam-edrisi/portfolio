@@ -75,12 +75,12 @@ Born Esfand 1373 (1995).
 - Trello
 - [TODO: code review and Git branch workflow you use]
 
-**Learning and adjacent skills (not main front-end stack)**
+**Other technical skills**
 - Software testing basics [TODO: confirm]
 - Python, FastAPI, PostgreSQL (CRUD) [TODO: confirm level]
-- Django [TODO: learning or project use]
-- Docker [TODO: learning or project use]
-- Linux [TODO: learning or project use]
+- Django
+- Docker
+- Linux
 - Data: Pandas, NumPy, Matplotlib, Scikit-learn, OpenCV [TODO: confirm if you want these on the front-end CV]
 
 **Tools**
@@ -182,7 +182,7 @@ Born Esfand 1373 (1995).
 **Courses and certificates**
 - [TODO: React / JavaScript / Tailwind course — provider, date, link to certificate]
 - [TODO: any other relevant course]
-- Currently learning: software testing, Django, Docker, Linux. [TODO: provider and status]
+- Software testing, Django, Docker, Linux
 
 **Languages**
 - Persian — native

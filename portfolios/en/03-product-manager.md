@@ -36,7 +36,7 @@ I work where technical delivery meets planning and communication. In my engineer
 
 As a front-end developer, I built features with React, JavaScript and Tailwind CSS in Agile/Scrum teams. I have worked on the client/collaboration project Bonyani, and I run personal projects such as nissan-motors.info and labinofood.com. This means I understand what developers need: clear tickets, clear acceptance criteria and early feedback.
 
-My next step is product management. I bring planning, reporting, stakeholder communication and enough technical depth to talk with engineers and to read the product I manage. I am also learning Django, Docker, Linux and testing so my technical understanding stays current.
+My next step is product management. I bring planning, reporting, stakeholder communication and enough technical depth to talk with engineers and to read the product I manage. I also work with Django, Docker, Linux and testing so my technical understanding stays current.
 
 I speak Persian (native) and English (Duolingo English Test 125: Speaking 110, Writing 120, Reading 140, Listening 120).
 
@@ -174,7 +174,7 @@ Born Esfand 1373 (1995).
 **Courses and certificates**
 - [TODO: product management / project management / Scrum course — provider, date]
 - [TODO: Excel or data course]
-- Currently learning: Django, Docker, Linux, software testing [TODO: status]
+- Django, Docker, Linux, software testing
 
 **Languages**
 - Persian — native

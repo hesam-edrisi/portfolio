@@ -35,7 +35,7 @@ export const about = {
     'I turn designs and requirements into clean, responsive interfaces with React, JavaScript and Tailwind CSS. Before code, I worked in technical offices: progress reports, MSP schedules, contractor payment certificates, AutoCAD drawing review and document control.',
   paragraphs: [
     'My B.Sc. in Civil Engineering trained me to read requirements carefully, keep documents in order and respect deadlines. Today I use the same discipline in Agile/Scrum teams, from ticket to release. I like clear tickets, small commits and code that is easy to read.',
-    'I work on Bonyani, a client web app built with a team, and on personal websites such as nissan-motors.info and labinofood.com. I am growing my skills in software testing (manual testing, test cases, regression, Selenium), Django, Docker and Linux.',
+    'I work on Bonyani, a client web app built with a team, and on personal websites such as nissan-motors.info and labinofood.com. I also work with software testing (manual testing, test cases, regression, Selenium), Django, Docker and Linux.',
     'Outside work I play guitar, sing and write songs, play chess (1650 Rapid) and run. I spend time in the nature of Talesh, in the kiwi garden and at Blue Cottage.',
   ],
   facts: [
@@ -43,7 +43,7 @@ export const about = {
     ['Born', 'Esfand 1373 (1995)'],
     ['Education', 'B.Sc. Civil Engineering'],
     ['Languages', 'Persian (native) · English, Duolingo 125 (Speaking 110 · Writing 120 · Reading 140 · Listening 120)'],
-    ['Expanding into', 'Software testing, Selenium, Django, Docker, Linux'],
+    ['Also skilled in', 'Software testing, Selenium, Django, Docker, Linux'],
   ],
   skills: [
     {
@@ -59,8 +59,8 @@ export const about = {
       items: ['Progress reports', 'MSP (Microsoft Project) schedules', 'Contractor payment certificates', 'AutoCAD drawing review', 'Document control', 'Excel'],
     },
     {
-      title: 'Data and learning',
-      items: ['Python, Pandas, NumPy, SQL (PostgreSQL)', 'FastAPI', 'Selenium (learning)', 'Django, Docker, Linux (learning)'],
+      title: 'Data and tools',
+      items: ['Python, Pandas, NumPy, SQL (PostgreSQL)', 'FastAPI', 'Selenium', 'Django, Docker, Linux'],
     },
   ],
   interests: {
@@ -179,7 +179,7 @@ export const services = [
   },
   {
     title: 'Manual testing and QA',
-    body: 'Test cases that others can run, clear bug reports with steps to reproduce, regression checklists and Jira workflow. I am also learning automation with Selenium.',
+    body: 'Test cases that others can run, clear bug reports with steps to reproduce, regression checklists and Jira workflow. I also automate checks with Selenium.',
   },
   {
     title: 'Reporting and planning',

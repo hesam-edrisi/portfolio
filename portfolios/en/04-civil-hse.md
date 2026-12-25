@@ -163,7 +163,7 @@ Born Esfand 1373 (1995).
 - MS Project (MSP) — [TODO: training or self-taught — confirm]
 - AutoCAD — [TODO: training — confirm]
 - [TODO: any other course: contract management, Excel, safety, first aid]
-- Other learning: software testing, Django, Docker, Linux [TODO: keep only if relevant]
+- Other skills: software testing, Django, Docker, Linux
 
 **Languages**
 - Persian — native

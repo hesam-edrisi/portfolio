@@ -10,7 +10,7 @@ One short summary per role. Use it to pick the right version for each employer, 
 
 ## 2. QA Engineer / Software Tester
 
-**Message to an employer:** A junior QA engineer with a real technical background: front-end development, document control and drawing review. Detail-oriented, writes structured documentation, knows Jira and Scrum, and is learning automation with Selenium and ISTQB.
+**Message to an employer:** A junior QA engineer with a real technical background: front-end development, document control and drawing review. Detail-oriented, writes structured documentation, knows Jira and Scrum, and automates checks with Selenium (ISTQB: [TODO: status]).
 
 **Needs evidence or samples:** Test case and bug report samples; exact testing contribution on Bonyani; ISTQB and course status; Selenium practice repo; one metric; dates and employer names.
 
