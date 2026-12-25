@@ -85,7 +85,7 @@ export const projects: Project[] = [
     role: ['توسعهٔ فرانت‌اند', 'توسعهٔ هوش مصنوعی', 'تست QA / نرم‌افزار', 'کار تیمی اسکرام'],
     deliverables: ['رابط React واکنش‌گرا', 'کامپوننت‌های Tailwind', 'قابلیت‌های هوش مصنوعی', 'تست نرم‌افزار', 'کار مبتنی بر تیکت'],
     link: 'https://bonyani.ir/fa/app',
-    cover: asset('images/projects/bonyani.jpg'),
+    cover: asset('images/projects/bonyani.webp'),
     body: [
       'بنیان یک پلتفرم آموزش آنلاین برای دانش‌آموزان ایران است. دوره‌ها را بر اساس پایه (هفتم تا دوازدهم) و رشته (ریاضی، تجربی و انسانی) دسته‌بندی می‌کند. بسته‌های ویژه شب امتحان و دوره‌های کنکور هم دارد، با نام مدرس، قیمت و اعتبار ۱۲ ماهه. این پلتفرم روی وب و به شکل اپلیکیشن موبایل در دسترس است.',
       'در این پروژهٔ کارفرمایی، من با تیم به‌عنوان توسعه‌دهنده فرانت‌اند، توسعه‌دهنده هوش مصنوعی و تستر نرم‌افزار کار می‌کنم. طرح‌ها و نیازها را به رابط‌های واکنش‌گرا با React، JavaScript و Tailwind CSS تبدیل می‌کنم، روی بخش‌های هوش مصنوعی محصول کار می‌کنم و اپلیکیشن را به‌عنوان QA تست می‌کنم. تیم در دوره‌های چابک/اسکرام کار می‌کند. تیکت، کامیت‌های کوچک و ارتباط روشن کار مشترک را پیش می‌برد و من همین‌طور دوست دارم بسازم.',
@@ -104,7 +104,7 @@ export const projects: Project[] = [
     role: ['پروژهٔ شخصی'],
     deliverables: ['وب‌سایت'],
     link: 'https://nissan-motors.info',
-    cover: asset('images/projects/nissan-motors-info.jpg'),
+    cover: asset('images/projects/nissan-motors-info.webp'),
     body: [
       'Nissan Motors Info یک پروژهٔ وب‌سایت شخصی است. در nissan-motors.info فعال است.',
       'این پروژه از کارهای کارفرمایی جداست: پروژه‌ای شخصی که در آن ایده‌های تازه را تمرین می‌کنم و مهارت فرانت‌اند خود را تیز نگه می‌دارم.',
@@ -122,7 +122,7 @@ export const projects: Project[] = [
     role: ['پروژهٔ شخصی'],
     deliverables: ['وب‌سایت'],
     link: 'https://labinofood.com',
-    cover: asset('images/projects/labino-food.jpg'),
+    cover: asset('images/projects/labino-food.webp'),
     body: [
       'Labino Food یک پروژهٔ وب‌سایت شخصی است. در labinofood.com فعال است.',
       'این پروژه از کارهای کارفرمایی جداست: پروژه‌ای شخصی که در آن چیدمان‌ها، ساختار محتوا و ایده‌های سرعت سایت را امتحان می‌کنم.',
@@ -140,7 +140,7 @@ export const projects: Project[] = [
     role: ['پروژهٔ وب‌سایت'],
     deliverables: ['وب‌سایت اقامتگاه'],
     link: 'https://www.instagram.com/talesh.garden',
-    cover: asset('images/projects/blue-cottage-talesh.jpg'),
+    cover: asset('images/projects/blue-cottage-talesh.webp'),
     body: [
       'Blue Cottage یک اقامتگاه در تالش است. این پروژه وب‌سایت و حضور آنلاین آن را پوشش می‌دهد.',
       'سایت هنوز در حال ساخت است. صفحهٔ اینستاگرام Blue Cottage را در @talesh.garden ببینید.',
