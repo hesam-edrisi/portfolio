@@ -98,7 +98,7 @@ Born Esfand 1373 (1995).
 - **Type:** Client / collaboration project (team work)
 - **Stack:** React, JavaScript, Tailwind CSS [TODO: confirm final stack]
 
-- **Problem:** [TODO: one sentence: what problem Bonyani solves and who the users are. Example: "Users needed a simple way to … on mobile."]
+- **Problem:** School students in Iran need a clear way to find and buy the right course for their grade, from 7th to 12th, and their field (math, science, humanities) or for the konkur, on web and mobile.
 - **Solution:** [TODO: your main contribution: which pages, components or features you built. Example: "Responsive React pages for …, built with Tailwind components."]
 - **My Role:** Front-end developer in a team. I built and maintained UI with React and Tailwind CSS, and worked in Scrum with the team and client. [TODO: team size, ticket tool, ceremonies you joined]
 - **Result:** [TODO: outcome in one line: live and used by real users, key screens delivered, feedback from client, Lighthouse score if measured]

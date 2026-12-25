@@ -91,9 +91,9 @@ Born Esfand 1373 (1995).
 
 - **Link:** https://bonyani.ir/fa/app
 - **Type:** Client / collaboration project (team work)
-- **Product area:** [TODO: confirm what Bonyani does for users]
+- **Product area:** Online learning platform for school students in Iran. Courses by grade (7th to 12th) and field (math, science, humanities), special exam-night packages, konkur courses, on web and mobile app.
 
-- **Problem:** [TODO: one sentence: the client needed a working web app for real users, delivered by a team on a schedule]
+- **Problem:** Students and their parents need a simple way to find, compare and buy the right course for their grade and exam, with clear prices and a set access period.
 - **Solution:** [TODO: your part: requirements clarification, task planning, tracking in Jira, communication between client and developers, release review]
 - **My Role:** [TODO: confirm — e.g. coordination, planning, front-end development, stakeholder communication]
 - **Result:** [TODO: outcome: on-time delivery, scope covered, client feedback]
