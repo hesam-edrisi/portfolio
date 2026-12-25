@@ -16,7 +16,9 @@ export function About() {
             {about.facts.map(([label, value]) => (
               <div key={label} className="border-t border-line pt-4 first:border-t-0 first:pt-0">
                 <dt className="text-[13px] text-muted">{label}</dt>
-                <dd className="mt-1 text-[17px] leading-relaxed">{value}</dd>
+                <dd className="mt-1 text-[17px] leading-relaxed">
+                  {/^\+[\d\s-]+$/.test(value) ? <span dir="ltr" className="inline-block tabular-nums">{value}</span> : value}
+                </dd>
               </div>
             ))}
           </dl>

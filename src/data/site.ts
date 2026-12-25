@@ -8,7 +8,7 @@ export const site = {
   location: 'Iran',
   timezone: 'Asia/Tehran',
   email: 'Hesamedrisi1995@gmail.com',
-  phone: '+989358023011',
+  phone: '+98 935 802 3011',
   available: true,
   intro:
     'I build responsive web interfaces with React and Tailwind CSS, and I keep engineering projects organised: progress reports, schedules, payment certificates and document control.',
@@ -41,7 +41,7 @@ export const about = {
   ],
   facts: [
     ['Based in', 'Iran'],
-    ['Phone', '+989358023011'],
+    ['Phone', '+98 935 802 3011'],
     ['Born', 'Esfand 1373 (1995)'],
     ['Education', 'B.Sc. Civil Engineering'],
     ['Languages', 'Persian (native) · English, Duolingo 125 (Speaking 110 · Writing 120 · Reading 140 · Listening 120)'],
