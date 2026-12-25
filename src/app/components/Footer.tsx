@@ -47,6 +47,9 @@ export function Footer() {
                   <ArrowUpRight className="size-4 rtl:-scale-x-100" />
                 </a>
               </Magnetic>
+              <a href={`tel:${site.phone}`} dir="ltr" className="link-draw text-[17px] font-medium tabular-nums">
+                {site.phone}
+              </a>
               <p className="text-[14px] text-muted">
                 {site.available ? ui.footer.available : ui.footer.unavailable}
               </p>
