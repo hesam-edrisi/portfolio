@@ -13,7 +13,7 @@ export const ui = {
   home: {
     heading: ['Code, plans', 'and clear', 'reports'],
     selectedWork: 'Selected work',
-    countSuffix: 'projects, client and personal',
+    countSuffix: 'projects',
     moreAbout: 'More about me',
     whatIDo: 'What I do',
     servicesLead: 'Four areas where I have real work to show.',
@@ -21,7 +21,6 @@ export const ui = {
   about: { skills: 'Skills', experience: 'Experience and education' },
   work: {
     allWork: 'All work',
-    client: 'Client',
     status: 'Status',
     role: 'Role',
     delivered: 'Delivered',

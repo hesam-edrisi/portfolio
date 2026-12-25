@@ -35,7 +35,7 @@ export const about = {
     'I turn designs and requirements into clean, responsive interfaces with React, JavaScript and Tailwind CSS. Before code, I worked in technical offices: progress reports, MSP schedules, contractor payment certificates, AutoCAD drawing review and document control.',
   paragraphs: [
     'My B.Sc. in Civil Engineering trained me to read requirements carefully, keep documents in order and respect deadlines. Today I use the same discipline in Agile/Scrum teams, from ticket to release. I like clear tickets, small commits and code that is easy to read.',
-    'I work on Bonyani, a client web app built with a team, and on personal websites such as nissan-motors.info and labinofood.com. I also work with software testing (manual testing, test cases, regression, Selenium), Django, Docker and Linux.',
+    'I work on Bonyani, a web app built with a team, and on websites such as nissan-motors.info and labinofood.com. I also work with software testing (manual testing, test cases, regression, Selenium), Django, Docker and Linux.',
     'Outside work I play guitar, sing and write songs, play chess (1650 Rapid) and run. I spend time in the nature of Talesh, in the kiwi garden and at Blue Cottage.',
   ],
   facts: [
@@ -73,7 +73,6 @@ export const about = {
 export interface Project {
   slug: string
   title: string
-  client: string
   category: string
   status: string
   cover?: string
@@ -92,7 +91,6 @@ export const projects: Project[] = [
   {
     slug: 'bonyani',
     title: 'Bonyani App',
-    client: 'Client / Collaboration',
     category: 'Web app',
     status: 'Live',
     tint: '#dfe3f7',
@@ -103,51 +101,48 @@ export const projects: Project[] = [
     cover: asset('images/projects/bonyani.webp'),
     body: [
       'Bonyani is an online learning platform for school students in Iran. It lists courses by grade, from 7th to 12th, and by field: math, science and humanities. It also has special exam-night packages and konkur courses, with teacher names, prices and a 12-month access period. The platform runs on the web and as a mobile app.',
-      'On this client project I work with a team as a front-end developer, AI developer and software tester. I turn designs and requirements into responsive interfaces with React, JavaScript and Tailwind CSS, work on the AI parts of the product, and test the app as QA. The team works in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
-      'The app is live at bonyani.ir/fa/app and has a mobile app too. This is client work, not a personal project.',
+      'On this project I work with a team as a front-end developer, AI developer and software tester. I turn designs and requirements into responsive interfaces with React, JavaScript and Tailwind CSS, work on the AI parts of the product, and test the app as QA. The team works in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
+      'The app is live at bonyani.ir/fa/app and has a mobile app too.',
     ],
     size: 'large',
   },
   {
     slug: 'nissan-motors-info',
     title: 'Nissan Motors Info',
-    client: 'Personal',
     category: 'Website',
     status: 'Live',
     tint: '#dce3ee',
-    summary: 'A personal website project, live at nissan-motors.info.',
-    role: ['Personal project'],
+    summary: 'A website project, live at nissan-motors.info.',
+    role: ['Website project'],
     deliverables: ['Website'],
     link: 'https://nissan-motors.info',
     cover: asset('images/projects/nissan-motors-info.webp'),
     body: [
-      'Nissan Motors Info is a personal website project. It is live at nissan-motors.info.',
-      'It is separate from client work: a personal project where I practice new ideas and keep my front-end skills sharp.',
+      'Nissan Motors Info is a website project. It is live at nissan-motors.info.',
+      'On this site I try new ideas and keep my front-end skills sharp.',
     ],
     size: 'small',
   },
   {
     slug: 'labino-food',
     title: 'Labino Food',
-    client: 'Personal',
     category: 'Website',
     status: 'Live',
     tint: '#f1e6d2',
-    summary: 'A personal website project for Labino Food, live at labinofood.com.',
-    role: ['Personal project'],
+    summary: 'A website project for Labino Food, live at labinofood.com.',
+    role: ['Website project'],
     deliverables: ['Website'],
     link: 'https://labinofood.com',
     cover: asset('images/projects/labino-food.webp'),
     body: [
-      'Labino Food is a personal website project. It is live at labinofood.com.',
-      'It is separate from client work: a personal project where I try layouts, content structure and performance ideas.',
+      'Labino Food is a website project. It is live at labinofood.com.',
+      'On this site I try layouts, content structure and performance ideas.',
     ],
     size: 'small',
   },
   {
     slug: 'blue-cottage-talesh',
     title: 'Blue Cottage Talesh',
-    client: 'Personal',
     category: 'Guesthouse website',
     status: 'In progress',
     tint: '#dde6dc',

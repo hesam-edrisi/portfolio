@@ -15,7 +15,7 @@ export const ui: Ui = {
   home: {
     heading: ['کد، برنامه', 'و گزارش‌های', 'روشن'],
     selectedWork: 'نمونه‌کارها',
-    countSuffix: 'پروژه، کاری و شخصی',
+    countSuffix: 'پروژه',
     moreAbout: 'بیشتر دربارهٔ من',
     whatIDo: 'چه کاری انجام می‌دهم',
     servicesLead: 'چهار حوزه که در آن‌ها کار واقعی برای نشان دادن دارم.',
@@ -23,7 +23,6 @@ export const ui: Ui = {
   about: { skills: 'مهارت‌ها', experience: 'سابقه و تحصیلات' },
   work: {
     allWork: 'همهٔ پروژه‌ها',
-    client: 'کارفرما',
     status: 'وضعیت',
     role: 'نقش',
     delivered: 'تحویل‌شده',

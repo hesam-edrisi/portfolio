@@ -43,7 +43,7 @@ export function WorkCard({ project, index = 0 }: { project: Project; index?: num
             </div>
           ) : (
             <div className="absolute inset-0 flex items-end p-6 sm:p-8">
-              <span className="text-[13px] uppercase tracking-[0.14em] text-fg/55">{project.client}</span>
+              <span className="text-[13px] uppercase tracking-[0.14em] text-fg/55">{project.category}</span>
             </div>
           )}
           <motion.span

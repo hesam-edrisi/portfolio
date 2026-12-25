@@ -44,7 +44,6 @@ export function Work() {
           </div>
         ) : (
           <div className="flex aspect-[16/10] flex-col items-center justify-center gap-2 px-6 text-center sm:aspect-[16/9]">
-            <span className="text-[13px] uppercase tracking-[0.16em] text-fg/55">{project.client}</span>
             <span className="font-display text-[clamp(32px,5vw,72px)] leading-none text-fg/80">{project.category}</span>
           </div>
         )}
@@ -54,7 +53,6 @@ export function Work() {
         <Reveal>
           <dl className="grid grid-cols-2 gap-x-6 gap-y-8 text-[14px] lg:grid-cols-1">
             {[
-              [c.ui.work.client, project.client],
               [c.ui.work.status, project.status],
               [c.ui.work.role, project.role.join('، ')],
               [c.ui.work.delivered, project.deliverables.join('، ')],
@@ -91,7 +89,7 @@ export function Work() {
             {next.cover ? (
               <img src={next.cover} alt="" className="size-full rounded-[10px] object-contain transition-transform duration-700 group-hover:scale-105" />
             ) : (
-              <span className="text-[12px] uppercase tracking-[0.14em] text-fg/55">{next.client}</span>
+              <span className="text-[12px] uppercase tracking-[0.14em] text-fg/55">{next.category}</span>
             )}
           </span>
         </div>
