@@ -190,7 +190,7 @@ export const experience = [
   {
     period: '',
     title: 'Front-End Developer',
-    detail: 'React, JavaScript and Tailwind CSS in Agile/Scrum teams. Client project: Bonyani app.',
+    detail: 'React, JavaScript and Tailwind CSS in Agile/Scrum teams. Project: Bonyani app.',
   },
   {
     period: '',

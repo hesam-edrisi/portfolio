@@ -169,7 +169,7 @@ export const experience: ExperienceInfo[] = [
   {
     period: '',
     title: 'توسعه‌دهندهٔ فرانت‌اند',
-    detail: 'React، JavaScript و Tailwind CSS در تیم‌های چابک/اسکرام. پروژهٔ کارفرمایی: اپلیکیشن Bonyani.',
+    detail: 'React، JavaScript و Tailwind CSS در تیم‌های چابک/اسکرام. پروژه: اپلیکیشن Bonyani.',
   },
   {
     period: '',
