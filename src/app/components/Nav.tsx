@@ -79,7 +79,7 @@ export function Nav() {
           <a href={`mailto:${c.site.email}`} className="link-draw hidden whitespace-nowrap text-[14px] text-muted transition-colors hover:text-fg md:inline">
             {c.ui.nav.contact}
           </a>
-          <div className="flex items-center rounded-[10px] border border-line-strong p-0.5" role="group" aria-label={c.ui.nav.switchAria}>
+          <div className="flex items-center gap-1 rounded-[10px] border border-line-strong p-0.5 sm:gap-2" role="group" aria-label={c.ui.nav.switchAria}>
             {langOptions.map(({ code, label }) => (
               <button
                 key={code}
