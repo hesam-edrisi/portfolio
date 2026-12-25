@@ -83,6 +83,7 @@ export interface Project {
   role: string[]
   deliverables: string[]
   link?: string
+  linkText?: string
   body: string[]
   size: 'large' | 'small'
 }
@@ -145,17 +146,18 @@ export const projects: Project[] = [
   {
     slug: 'blue-cottage-talesh',
     title: 'Blue Cottage Talesh',
-    category: 'Guesthouse website',
-    status: 'In progress',
+    category: 'Renovation and guesthouse',
+    status: 'Completed',
     tint: '#dde6dc',
-    summary: 'Website project for Blue Cottage, a guesthouse in Talesh.',
-    role: ['Website project'],
-    deliverables: ['Guesthouse website'],
+    summary: 'A completed renovation project: Blue Cottage, a guesthouse in Talesh.',
+    role: ['Renovation', 'Guesthouse'],
+    deliverables: ['Renovated guesthouse'],
     link: 'https://www.instagram.com/talesh.garden',
+    linkText: 'Follow on Instagram',
     cover: asset('images/projects/blue-cottage-talesh.webp'),
     body: [
-      'Blue Cottage is a guesthouse in Talesh. This project covers its website and online presence.',
-      'The website is still in progress. You can follow Blue Cottage on Instagram: @talesh.garden.',
+      'Blue Cottage is a guesthouse in Talesh. This project is the renovation of the building into a finished guesthouse.',
+      'The project is completed. You can see Blue Cottage on Instagram: @talesh.garden.',
       'Blue Cottage sits in the nature of Talesh, near the kiwi garden where I spend time.',
     ],
     size: 'large',

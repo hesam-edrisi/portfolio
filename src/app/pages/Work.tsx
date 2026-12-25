@@ -65,7 +65,7 @@ export function Work() {
             {project.link && (
               <div className="border-t border-line pt-3">
                 <a href={project.link} className="link-draw inline-flex items-center gap-1 font-medium">
-                  {c.ui.work.visit}
+                  {project.linkText ?? c.ui.work.visit}
                   <ArrowUpRight className="size-4 rtl:-scale-x-100" />
                 </a>
               </div>
