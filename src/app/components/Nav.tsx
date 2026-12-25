@@ -23,11 +23,18 @@ export function Nav() {
   const { theme, toggle } = useTheme()
   const time = useLocalTime()
   const location = useLocation()
+  const [hidden, setHidden] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40)
-    onScroll()
+    let last = window.scrollY
+    const onScroll = () => {
+      const y = window.scrollY
+      const goingUp = y < last
+      setHidden(y > last && y > 120)
+      setScrolled(y > 40 && goingUp)
+      last = y
+    }
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
@@ -47,7 +54,8 @@ export function Nav() {
   return (
     <header
       className={cx(
-        'fixed inset-x-0 top-0 z-40 border-b transition-[background-color,border-color] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]',
+        'fixed inset-x-0 top-0 z-40 border-b transition-[background-color,border-color,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]',
+        hidden && '-translate-y-full',
         scrolled ? 'border-line bg-bg' : 'pointer-events-none border-transparent bg-transparent [&_a]:pointer-events-auto [&_button]:pointer-events-auto',
       )}
     >
