@@ -223,6 +223,11 @@ export const experience = [
   },
   {
     period: '',
+    title: 'Eslam Bridge Project — Technical Office Specialist',
+    detail: 'Participation in the Eslam Bridge project in Asalem as a technical office specialist.',
+  },
+  {
+    period: '',
     title: 'B.Sc. Civil Engineering',
     detail: 'Bachelor of Science in Civil Engineering.',
   },
