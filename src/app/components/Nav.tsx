@@ -2,7 +2,7 @@ import { Moon, Sun } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 
-import { useI18n } from '../i18n'
+import { cycleLang, useI18n } from '../i18n'
 import { useTheme } from '../theme'
 import { cx } from '../lib/cx'
 
@@ -75,7 +75,7 @@ export function Nav() {
           </a>
           <button
             type="button"
-            onClick={() => setLang(lang === 'en' ? 'fa' : 'en')}
+            onClick={() => setLang(cycleLang(lang))}
             aria-label={c.ui.nav.switchAria}
             className="whitespace-nowrap rounded-[10px] border border-line-strong px-2 py-1.5 text-[12px] text-muted transition-colors hover:border-fg hover:text-fg sm:px-3 sm:text-[13px]"
           >

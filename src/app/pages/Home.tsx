@@ -49,9 +49,6 @@ export function Home() {
       <section id="work" className="mx-auto max-w-[1400px] scroll-mt-20 px-5 pt-24 sm:px-8 sm:pt-32">
         <div className="flex items-end justify-between">
           <Lines as="h2" className="font-display text-[44px] sm:text-[64px]" lines={[c.ui.home.selectedWork]} />
-          <Reveal className="hidden text-[14px] text-muted sm:block">
-            {c.projects.length} {c.ui.home.countSuffix}
-          </Reveal>
         </div>
         <div className="mt-12 grid gap-x-6 gap-y-14 md:grid-cols-2 lg:gap-x-8 lg:gap-y-20">
           {c.projects.map((p, i) => (
