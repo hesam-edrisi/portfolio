@@ -4,7 +4,7 @@ import type { CSSProperties } from 'react'
 import { Link, Navigate, useParams } from 'react-router'
 
 import { useI18n } from '../i18n'
-import { Lines, Parallax, Reveal } from '../components/motion'
+import { Lines, Reveal } from '../components/motion'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -39,7 +39,9 @@ export function Work() {
         style={{ '--tint': project.tint } as CSSProperties}
       >
         {project.cover ? (
-          <Parallax src={project.cover} alt={project.title} className="aspect-[16/10] sm:aspect-[16/9]" strength={5} />
+          <div className="flex aspect-[16/10] items-center justify-center p-3 sm:aspect-[16/9] sm:p-6">
+            <img src={project.cover} alt={project.title} className="size-full rounded-[16px] object-contain shadow-[0_12px_40px_rgba(0,0,0,0.14)]" />
+          </div>
         ) : (
           <div className="flex aspect-[16/10] flex-col items-center justify-center gap-2 px-6 text-center sm:aspect-[16/9]">
             <span className="text-[13px] uppercase tracking-[0.16em] text-fg/55">{project.client}</span>
@@ -81,28 +83,13 @@ export function Work() {
         </div>
       </div>
 
-      {project.cover && (
-        <div className="mt-16 grid gap-6 md:grid-cols-2">
-          <Reveal>
-            <div className="tint-panel image-frame aspect-[4/3] rounded-image" style={{ '--tint': project.tint } as CSSProperties}>
-              <img src={project.cover} alt="" className="size-full object-cover" style={{ transform: 'scale(1.6)', transformOrigin: '30% 40%' }} />
-            </div>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <div className="tint-panel image-frame aspect-[4/3] rounded-image" style={{ '--tint': project.tint } as CSSProperties}>
-              <img src={project.cover} alt="" className="size-full object-cover" style={{ transform: 'scale(2.2)', transformOrigin: '70% 65%' }} />
-            </div>
-          </Reveal>
-        </div>
-      )}
-
       <Link to={`/work/${next.slug}`} className="group mt-32 block border-t border-line pt-10">
         <p className="text-[14px] text-muted">{c.ui.work.next}</p>
         <div className="mt-3 flex items-end justify-between gap-6">
           <h2 className="font-display text-[clamp(44px,8vw,120px)] transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-3 rtl:group-hover:-translate-x-3">{next.title}</h2>
           <span className="tint-panel image-frame hidden aspect-[4/3] w-[260px] shrink-0 place-items-end rounded-[20px] p-5 sm:grid" style={{ '--tint': next.tint } as CSSProperties}>
             {next.cover ? (
-              <img src={next.cover} alt="" className="size-full object-cover transition-transform duration-700 group-hover:scale-105" />
+              <img src={next.cover} alt="" className="size-full rounded-[10px] object-contain transition-transform duration-700 group-hover:scale-105" />
             ) : (
               <span className="text-[12px] uppercase tracking-[0.14em] text-fg/55">{next.client}</span>
             )}

@@ -5,7 +5,6 @@ import { Link } from 'react-router'
 import type { Project } from '../../data/site'
 import { useI18n } from '../i18n'
 import { cx } from '../lib/cx'
-import { Parallax } from './motion'
 
 export function WorkCard({ project, index = 0 }: { project: Project; index?: number }) {
   const { c } = useI18n()
@@ -35,10 +34,12 @@ export function WorkCard({ project, index = 0 }: { project: Project; index?: num
           y.set(e.clientY - rect.top)
         }}
       >
-        <div className={cx('tint-panel relative overflow-hidden rounded-image', project.size === 'large' ? 'aspect-[16/10]' : 'aspect-[4/5] md:aspect-[4/4.6]')} style={{ '--tint': project.tint } as CSSProperties}>
+        <div className={cx('tint-panel relative overflow-hidden rounded-image', 'aspect-[16/10]')} style={{ '--tint': project.tint } as CSSProperties}>
           {project.cover ? (
-            <div className="absolute inset-0 transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]">
-              <Parallax src={project.cover} alt={project.title} className="size-full" strength={6} />
+            <div className="absolute inset-0 p-3 sm:p-5">
+              <div className="flex size-full items-center justify-center overflow-hidden rounded-[14px] shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-transform duration-[1200ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.02]">
+                <img src={project.cover} alt={project.title} className="size-full object-contain" loading="lazy" />
+              </div>
             </div>
           ) : (
             <div className="absolute inset-0 flex items-end p-6 sm:p-8">
