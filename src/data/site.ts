@@ -43,7 +43,7 @@ export const about = {
     ['Born', 'Esfand 1373 (1995)'],
     ['Education', 'B.Sc. Civil Engineering'],
     ['Languages', 'Persian (native) · English, Duolingo 125 (about IELTS 6.5)'],
-    ['Currently learning', 'Software testing, Selenium, Django, Docker, Linux'],
+    ['Expanding into', 'Software testing, Selenium, Django, Docker, Linux'],
   ],
   skills: [
     {

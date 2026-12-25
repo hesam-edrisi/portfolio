@@ -44,7 +44,7 @@ export const about: AboutInfo = {
     ['متولد', 'اسفند ۱۳۷۳ (۱۹۹۵)'],
     ['تحصیلات', 'کارشناسی مهندسی عمران'],
     ['زبان‌ها', 'فارسی (زبان مادری) · انگلیسی، Duolingo 125 (حدود IELTS 6.5)'],
-    ['در حال یادگیری', 'تست نرم‌افزار، Selenium، Django، Docker، Linux'],
+    ['در حال گسترش', 'تست نرم‌افزار، Selenium، Django، Docker، Linux'],
   ],
   skills: [
     {
