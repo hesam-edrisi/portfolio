@@ -11,7 +11,7 @@ export const site = {
   phone: '+98 935 802 3011',
   available: true,
   intro:
-    'I build responsive web interfaces with React and Tailwind CSS, and I keep engineering projects organised: progress reports, schedules, payment certificates and document control.',
+    'I build responsive web interfaces, and I keep engineering projects organised: progress reports, schedules, payment certificates and document control.',
   socials: [
     { label: 'Telegram', href: 'https://t.me/HesamEdrisi' },
     { label: 'WhatsApp', href: 'https://wa.me/989358023011' },
@@ -33,7 +33,7 @@ export const site = {
 export const about = {
   headline: ['Web developer,', 'technical office,', 'enduring, unified quality'],
   lead:
-    'I turn designs and requirements into clean, responsive interfaces with React, JavaScript and Tailwind CSS. Before code, I worked in technical offices: progress reports, MSP schedules, contractor payment certificates, AutoCAD drawing review and document control.',
+    'I turn designs and requirements into clean, responsive interfaces. Before code, I worked in technical offices: progress reports, MSP schedules, contractor payment certificates, AutoCAD drawing review and document control.',
   paragraphs: [
     'My B.Sc. in Civil Engineering trained me to read requirements carefully, keep documents in order and respect deadlines. Today I use the same discipline in Agile/Scrum teams, from ticket to release. I like clear tickets, small commits and code that is easy to read.',
     'I work on Bonyani, a web app built with a team, and on websites such as nissan-motors.info and labinofood.com. I also work with software testing (manual testing, test cases, regression, Selenium), Django, Docker and Linux.',
@@ -44,7 +44,7 @@ export const about = {
     ['Phone', '+98 935 802 3011'],
     ['Born', 'Esfand 1373 (1995)'],
     ['Education', 'B.Sc. Civil Engineering'],
-    ['Languages', 'Persian (native) · English, Duolingo 125 (Speaking 110 · Writing 120 · Reading 140 · Listening 120)'],
+    ['Languages', 'Persian (native) · English, Duolingo 125 (Speaking 110 · Writing 120 · Reading 140 · Listening 120) · Arabic'],
     ['Also skilled in', 'Software testing, Selenium, Django, Docker, Linux'],
   ],
   skills: [
@@ -97,14 +97,14 @@ export const projects: Project[] = [
     category: 'Web app',
     status: 'Live',
     tint: '#dfe3f7',
-    summary: 'A live online learning platform for school students in Iran: courses by grade and field, exam-night packages and konkur courses, on web and mobile. Web development, AI development and software testing with React, JavaScript and Tailwind CSS in an Agile/Scrum team.',
+    summary: 'A live online learning platform for school students in Iran: courses by grade and field, exam-night packages and konkur courses, on web and mobile. Web development, AI development and software testing in an Agile/Scrum team.',
     role: ['Web Development', 'AI Development', 'QA / Software Testing', 'Scrum teamwork'],
     deliverables: ['Responsive React UI', 'Tailwind components', 'AI features', 'Software testing', 'Ticket-based workflow'],
     link: 'https://bonyani.ir/fa/app',
     cover: asset('images/projects/bonyani.webp'),
     body: [
       'Bonyani is an online learning platform for school students in Iran. It lists courses by grade, from 7th to 12th, and by field: math, science and humanities. It also has special exam-night packages and konkur courses, with teacher names, prices and a 12-month access period. The platform runs on the web and as a mobile app.',
-      'On this project I work with a team as a web developer, AI developer and software tester. I turn designs and requirements into responsive interfaces with React, JavaScript and Tailwind CSS, work on the AI parts of the product, and test the app as QA. The team works in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
+      'On this project I work with a team as a web developer, AI developer and software tester. I turn designs and requirements into responsive interfaces, work on the AI parts of the product, and test the app as QA. The team works in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
       'The app is live at bonyani.ir/fa/app and has a mobile app too.',
     ],
     size: 'large',
@@ -174,7 +174,7 @@ export type ExperienceInfo = (typeof experience)[number]
 export const services = [
   {
     title: 'Web development',
-    body: 'Responsive interfaces built with React, JavaScript and Tailwind CSS. Reusable components, layouts that work on phone and desktop, and work inside your Scrum team and ticket tool.',
+    body: 'Responsive interfaces. Reusable components, layouts that work on phone and desktop, and work inside your Scrum team and ticket tool.',
   },
   {
     title: 'Manual testing and QA',
@@ -194,7 +194,7 @@ export const experience = [
   {
     period: '',
     title: 'Web Developer',
-    detail: 'React, JavaScript and Tailwind CSS in Agile/Scrum teams. Project: Bonyani app.',
+    detail: 'Responsive web interfaces in Agile/Scrum teams. Project: Bonyani app.',
   },
   {
     period: '',
