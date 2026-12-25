@@ -65,7 +65,7 @@ export function Nav() {
         scrolled ? 'border-line bg-bg' : 'pointer-events-none border-transparent bg-transparent [&_a]:pointer-events-auto [&_button]:pointer-events-auto',
       )}
     >
-      <div className="mx-auto grid h-16 max-w-[1400px] grid-cols-[1fr_auto_1fr] items-center gap-2 px-4 sm:gap-6 sm:px-8">
+      <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between gap-2 px-3 sm:grid sm:grid-cols-[1fr_auto_1fr] sm:gap-6 sm:px-8">
         <nav className="flex items-center gap-2 sm:gap-6">
           {link('/#work', c.ui.nav.work)}
           {link('/about', c.ui.nav.about)}
@@ -75,7 +75,7 @@ export function Nav() {
           {c.site.name}
         </Link>
 
-        <div className="flex items-center justify-end gap-1.5 sm:gap-3">
+        <div className="flex shrink-0 items-center justify-end gap-1.5 sm:gap-3">
           <a href={`mailto:${c.site.email}`} className="link-draw hidden whitespace-nowrap text-[14px] text-muted transition-colors hover:text-fg md:inline">
             {c.ui.nav.contact}
           </a>
