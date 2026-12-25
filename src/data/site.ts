@@ -1,0 +1,203 @@
+// Everything about Hesam lives here. The pages read from this file.
+// Rules: no age (only Born Esfand 1373 (1995)), no personality labels,
+// no invented facts. [TODO: ...] marks details only Hesam can confirm.
+
+export const site = {
+  name: 'Hesam Edrisi',
+  role: 'Front-End Developer · Technical Office · QA · Product',
+  location: 'Iran',
+  timezone: 'Asia/Tehran',
+  email: 'Hesamedrisi1995@gmail.com',
+  available: true,
+  intro:
+    'I build responsive web interfaces with React and Tailwind CSS, and I keep engineering projects organised: progress reports, schedules, payment certificates and document control.',
+  socials: [
+    { label: 'Telegram', href: 'https://t.me/HesamEdrisi' },
+    { label: 'WhatsApp', href: 'https://wa.me/989358023011' },
+    { label: 'GitHub', href: 'https://github.com/hesam-edrisi' },
+    { label: 'Email', href: 'mailto:Hesamedrisi1995@gmail.com' },
+  ],
+  marquee: [
+    'Front-end development',
+    'React',
+    'Tailwind CSS',
+    'JavaScript',
+    'Agile / Scrum',
+    'Technical office',
+    'MSP reporting',
+    'Quality checks',
+  ],
+}
+
+export const about = {
+  headline: ['Front-end developer,', 'technical office,', 'always learning'],
+  lead:
+    'I turn designs and requirements into clean, responsive interfaces with React, JavaScript and Tailwind CSS. Before code, I worked in technical offices: progress reports, MSP schedules, contractor payment certificates, AutoCAD drawing review and document control.',
+  paragraphs: [
+    'My B.Sc. in Civil Engineering trained me to read requirements carefully, keep documents in order and respect deadlines. Today I use the same discipline in Agile/Scrum teams, from ticket to release. I like clear tickets, small commits and code that is easy to read.',
+    'I work on Bonyani, a client web app built with a team, and on personal websites such as nissan-motors.info and labinofood.com. I am growing my skills in software testing (manual testing, test cases, regression, Selenium), Django, Docker and Linux.',
+    'Outside work I play guitar, sing and write songs, play chess (1650 Rapid) and run. I spend time in the nature of Talesh, in the kiwi garden and at Blue Cottage.',
+  ],
+  facts: [
+    ['Based in', 'Iran'],
+    ['Born', 'Esfand 1373 (1995)'],
+    ['Education', 'B.Sc. Civil Engineering'],
+    ['Languages', 'Persian (native) · English, Duolingo 125 (about IELTS 6.5)'],
+    ['Currently learning', 'Software testing, Selenium, Django, Docker, Linux'],
+  ],
+  skills: [
+    {
+      title: 'Front-end',
+      items: ['HTML5, CSS3, JavaScript', 'React, Tailwind CSS', 'Responsive interfaces', 'Node.js (basic)', 'Git and GitHub'],
+    },
+    {
+      title: 'Quality and workflow',
+      items: ['Manual testing and test cases', 'Clear bug reports', 'Regression checks', 'Jira, Trello', 'Agile / Scrum, Kanban'],
+    },
+    {
+      title: 'Technical office',
+      items: ['Progress reports', 'MSP (Microsoft Project) schedules', 'Contractor payment certificates', 'AutoCAD drawing review', 'Document control', 'Excel'],
+    },
+    {
+      title: 'Data and learning',
+      items: ['Python, Pandas, NumPy, SQL (PostgreSQL)', 'FastAPI', 'Selenium (learning)', 'Django, Docker, Linux (learning)'],
+    },
+  ],
+  interests: {
+    title: 'Books and interests',
+    body:
+      'Guitar, singing and songwriting, chess (1650 Rapid) and running. Time in the nature of Talesh, the kiwi garden and Blue Cottage. Books I return to: Faust, The Master and Margarita, The Picture of Dorian Gray, Malakut, Upstream, The Design of Everyday Things and Between Parent and Child.',
+  },
+}
+
+export interface Project {
+  slug: string
+  title: string
+  client: string
+  category: string
+  status: string
+  cover?: string
+  tint: string
+  summary: string
+  role: string[]
+  deliverables: string[]
+  link?: string
+  body: string[]
+  size: 'large' | 'small'
+}
+
+export const projects: Project[] = [
+  {
+    slug: 'bonyani',
+    title: 'Bonyani App',
+    client: 'Client / Collaboration',
+    category: 'Web app',
+    status: 'Live',
+    tint: '#dfe3f7',
+    summary: 'A live client web app built with a team. Front-end work with React, JavaScript and Tailwind CSS, delivered in an Agile/Scrum workflow.',
+    role: ['Front-End Development', 'Scrum teamwork'],
+    deliverables: ['Responsive React UI', 'Tailwind components', 'Ticket-based workflow'],
+    link: 'https://bonyani.ir/fa/app',
+    body: [
+      'Bonyani is a client project built with a team. I worked on the front end: turning designs and requirements into responsive interfaces with React, JavaScript and Tailwind CSS.',
+      'The team worked in Agile/Scrum cycles. Tickets, small commits and clear communication keep shared work moving, and that is how I like to build.',
+      'The app is live at bonyani.ir/fa/app. This is client work, not a personal project.',
+    ],
+    size: 'large',
+  },
+  {
+    slug: 'nissan-motors-info',
+    title: 'Nissan Motors Info',
+    client: 'Personal',
+    category: 'Website',
+    status: 'Live',
+    tint: '#dce3ee',
+    summary: 'A personal website project, live at nissan-motors.info.',
+    role: ['Personal project'],
+    deliverables: ['Website'],
+    link: 'https://nissan-motors.info',
+    body: [
+      'Nissan Motors Info is a personal website project. It is live at nissan-motors.info.',
+      'It is separate from client work: a personal project where I practice new ideas and keep my front-end skills sharp.',
+    ],
+    size: 'small',
+  },
+  {
+    slug: 'labino-food',
+    title: 'Labino Food',
+    client: 'Personal',
+    category: 'Website',
+    status: 'Live',
+    tint: '#f1e6d2',
+    summary: 'A personal website project for Labino Food, live at labinofood.com.',
+    role: ['Personal project'],
+    deliverables: ['Website'],
+    link: 'https://labinofood.com',
+    body: [
+      'Labino Food is a personal website project. It is live at labinofood.com.',
+      'It is separate from client work: a personal project where I try layouts, content structure and performance ideas.',
+    ],
+    size: 'small',
+  },
+  {
+    slug: 'blue-cottage-talesh',
+    title: 'Blue Cottage Talesh',
+    client: 'Personal',
+    category: 'Guesthouse website',
+    status: 'In progress',
+    tint: '#dde6dc',
+    summary: 'Website project for Blue Cottage, a guesthouse in Talesh.',
+    role: ['Website project'],
+    deliverables: ['Guesthouse website'],
+    body: [
+      'Blue Cottage is a guesthouse in Talesh. This project covers its website and online presence.',
+      'The site is still in progress. The live link will be added when it is ready.',
+      'Blue Cottage sits in the nature of Talesh, near the kiwi garden where I spend time.',
+    ],
+    size: 'large',
+  },
+]
+
+export const bySlug = (slug: string) => projects.find((p) => p.slug === slug)
+
+export type SiteInfo = typeof site
+export type AboutInfo = typeof about
+export type ServiceInfo = (typeof services)[number]
+export type ExperienceInfo = (typeof experience)[number]
+
+export const services = [
+  {
+    title: 'Front-end development',
+    body: 'Responsive interfaces built with React, JavaScript and Tailwind CSS. Reusable components, layouts that work on phone and desktop, and work inside your Scrum team and ticket tool.',
+  },
+  {
+    title: 'Manual testing and QA',
+    body: 'Test cases that others can run, clear bug reports with steps to reproduce, regression checklists and Jira workflow. I am also learning automation with Selenium.',
+  },
+  {
+    title: 'Reporting and planning',
+    body: 'Progress reports, schedules in Microsoft Project (MSP), contractor payment certificates and Excel tracking. Regular, reliable reporting for managers and stakeholders.',
+  },
+  {
+    title: 'Technical office and document control',
+    body: 'AutoCAD drawing review, document registers, versioned records and traceable files. Records that site teams, contractors and management can trust.',
+  },
+]
+
+export const experience = [
+  {
+    period: '',
+    title: 'Front-End Developer',
+    detail: 'React, JavaScript and Tailwind CSS in Agile/Scrum teams. Client project: Bonyani app.',
+  },
+  {
+    period: '',
+    title: 'Technical Office Specialist',
+    detail: 'Progress reports, MSP schedules, contractor payment certificates, AutoCAD review and document control.',
+  },
+  {
+    period: '',
+    title: 'B.Sc. Civil Engineering',
+    detail: 'Bachelor of Science in Civil Engineering.',
+  },
+]
