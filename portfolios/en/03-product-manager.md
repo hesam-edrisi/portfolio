@@ -25,7 +25,8 @@
 - Scrum · Kanban · Jira · Trello
 - MSP scheduling · Progress reporting · Excel
 - Technical: React, JavaScript, Tailwind CSS, Python, SQL
-- Collaboration: Bonyani app · Blue Cottage Talesh
+- Collaboration: Bonyani app
+- Renovation and guesthouse: Blue Cottage Talesh
 - Born Esfand 1373 (1995)
 
 ---
@@ -99,17 +100,17 @@ Born Esfand 1373 (1995).
 - **Result:** [TODO: outcome: on-time delivery, scope covered, client feedback]
 - **Status:** Live at bonyani.ir/fa/app
 
-### Project 2 — Blue Cottage Talesh Guesthouse Project · Personal / [TODO: confirm client]
+### Project 2 — Blue Cottage Talesh Guesthouse Project · Completed renovation
 
-- **Link:** https://www.instagram.com/talesh.garden (Instagram: @talesh.garden; website in progress, link TODO)
-- **Type:** [TODO: confirm personal or client]
-- **Product area:** guesthouse website and online presence
+- **Link:** https://www.instagram.com/talesh.garden (Instagram: @talesh.garden)
+- **Type:** Renovation and guesthouse project
+- **Product area:** Guesthouse renovation and guest experience
 
-- **Problem:** [TODO: guests need clear information, photos and a simple way to contact or book]
-- **Solution:** [TODO: website pages, content structure, contact flow; what you planned and built]
-- **My Role:** [TODO: confirm — product owner, planner, website builder]
-- **Result:** [TODO: status — live or in progress; bookings or feedback if you have them]
-- **Status:** [TODO]
+- **Problem:** [TODO: one sentence: the state of the building before renovation and what guests needed]
+- **Solution:** Renovation of the building into a finished guesthouse. [TODO: confirm the scope: design, construction, furnishing, online presence]
+- **My Role:** [TODO: confirm your tasks in the renovation and the guesthouse]
+- **Result:** Completed guesthouse in Talesh, in use. [TODO: add bookings or feedback if you have them]
+- **Status:** Completed
 
 ### Project 3 — Site Progress Reporting and Schedule Control · Work project (Technical Office)
 
@@ -228,7 +229,7 @@ Books I value: *Faust*, *The Master and Margarita*, *The Picture of Dorian Gray*
 
 - [ ] Exact product/coordination tasks on Bonyani (what you decided, planned or tracked).
 - [ ] Bonyani users, goal and a measurable outcome.
-- [ ] Blue Cottage: website live link, role, status, personal or client.
+- [ ] Blue Cottage: role, renovation scope, completion details.
 - [ ] Work project names, dates and outcomes (with numbers if possible).
 - [ ] Any PM/Agile course or certificate.
 - [ ] Backlog, user story or acceptance criteria sample (can be created).

@@ -128,16 +128,16 @@ Born Esfand 1373 (1995).
 - **Result:** [TODO: outcome: live, features delivered, any feedback]
 - **Status:** Live at labinofood.com
 
-### Project 4 — Blue Cottage Talesh Guesthouse Website  ·  Personal / [TODO: confirm client]
+### Project 4 — Blue Cottage Talesh Guesthouse Renovation · Completed project
 
-- **Link:** https://www.instagram.com/talesh.garden (Instagram: @talesh.garden; website in progress, link TODO)
-- **Type:** [TODO: confirm — personal project or client work]
-- **Stack:** [TODO: confirm stack]
+- **Link:** https://www.instagram.com/talesh.garden (Instagram: @talesh.garden)
+- **Type:** Renovation and guesthouse project · Completed
+- **Tools and methods:** [TODO: confirm what was used in the renovation]
 
-- **Problem:** [TODO: one sentence: what guests needed, e.g. clean pages for photos and booking contact]
-- **Solution:** [TODO: pages and features you built]
-- **My Role:** [TODO: confirm]
-- **Result:** [TODO: outcome or status — is it live?]
+- **Problem:** [TODO: one sentence: the state of the building before renovation]
+- **Solution:** [TODO: what the renovation covered and what the guesthouse offers now]
+- **My Role:** [TODO: confirm your tasks]
+- **Result:** Completed guesthouse in Talesh. [TODO: add details if you have them]
 
 ### Other Projects
 - [TODO: add any other project with a link, one line and label Personal or Client]
@@ -238,7 +238,7 @@ Books I return to: *Faust*, *The Master and Margarita*, *The Picture of Dorian G
 - [ ] University name and graduation years.
 - [ ] Bonyani: problem sentence, your exact features, team size, ticket tool, measurable result.
 - [ ] Nissan and Labino: stack, your role, outcome.
-- [ ] Blue Cottage: website live link, role, personal or client.
+- [ ] Blue Cottage: role, renovation scope, completion details.
 - [ ] Course names, providers and dates; English test date.
 - [ ] Skill levels or years per skill.
 - [ ] One or two measured results (Lighthouse score, pages delivered, load time).

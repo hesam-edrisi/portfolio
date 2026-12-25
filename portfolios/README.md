@@ -31,4 +31,4 @@ Role summaries for employers: `SUMMARY.md`
 - Client / collaboration: https://bonyani.ir/fa/app
 - Personal: https://nissan-motors.info
 - Personal: https://labinofood.com
-- Guesthouse: Blue Cottage Talesh (Instagram: @talesh.garden; website in progress)
+- Renovation and guesthouse: Blue Cottage Talesh (completed; Instagram: @talesh.garden)
