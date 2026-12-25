@@ -30,7 +30,7 @@ export const site = {
 }
 
 export const about = {
-  headline: ['Front-end developer,', 'technical office,', 'always learning'],
+  headline: ['Front-end developer,', 'technical office,', 'enduring, unified quality'],
   lead:
     'I turn designs and requirements into clean, responsive interfaces with React, JavaScript and Tailwind CSS. Before code, I worked in technical offices: progress reports, MSP schedules, contractor payment certificates, AutoCAD drawing review and document control.',
   paragraphs: [
